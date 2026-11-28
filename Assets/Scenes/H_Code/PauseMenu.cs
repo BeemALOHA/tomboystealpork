@@ -21,6 +21,13 @@ public class PauseMenu : MonoBehaviour
     [Tooltip("ชื่อฉากเมนูหลัก (ต้องอยู่ใน Build Profiles)")]
     public string mainMenuScene = "MainMenu";
 
+    [Header("เพลงพื้นหลัง")]
+    [Tooltip("AudioSource ของเพลงในด่าน (ว่างไว้ = ใช้ Bgm Source จาก SoundManager)")]
+    public AudioSource bgmSource;
+
+    AudioSource Bgm => bgmSource != null ? bgmSource
+                     : (SoundManager.Instance != null ? SoundManager.Instance.bgmSource : null);
+
     void Start()
     {
         IsPaused = false;
@@ -54,6 +61,8 @@ public class PauseMenu : MonoBehaviour
         if (pausePanel) pausePanel.SetActive(true);
         if (settingsPanel) settingsPanel.SetActive(false);
         if (pauseButton) pauseButton.SetActive(false);
+
+        if (Bgm != null && Bgm.isPlaying) Bgm.Pause();   // หยุดเพลงชั่วคราว
     }
 
     public void Resume()
@@ -63,6 +72,8 @@ public class PauseMenu : MonoBehaviour
         if (pausePanel) pausePanel.SetActive(false);
         if (settingsPanel) settingsPanel.SetActive(false);
         if (pauseButton) pauseButton.SetActive(true);
+
+        if (Bgm != null) Bgm.UnPause();   // เล่นเพลงต่อจากจุดเดิม
     }
 
     public void Restart()

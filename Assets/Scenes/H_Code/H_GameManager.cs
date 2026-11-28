@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -74,6 +75,7 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         if (!IsPlaying) return;
+        if (PauseMenu.IsPaused) return;   // หยุดเกมอยู่ ไม่รับปุ่มฟริบ
         if (startTimer < startDelay)
         {
             startTimer += Time.deltaTime;
@@ -97,11 +99,18 @@ public class GameManager : MonoBehaviour
         if (kb != null && (kb.spaceKey.wasPressedThisFrame || kb.upArrowKey.wasPressedThisFrame || kb.wKey.wasPressedThisFrame))
             return true;
         var p = Pointer.current; // เมาส์ หรือ ทัชบนมือถือ
-        return p != null && p.press.wasPressedThisFrame;
+        return p != null && p.press.wasPressedThisFrame && !PointerOverUI();
 #else
-        return Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.UpArrow)
-            || Input.GetKeyDown(KeyCode.W) || Input.GetMouseButtonDown(0);
+        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W))
+            return true;
+        return Input.GetMouseButtonDown(0) && !PointerOverUI();
 #endif
+    }
+
+    /// <summary>คลิก/แตะโดนปุ่ม UI (เช่นปุ่มหยุด) = ไม่นับเป็นการฟริบ</summary>
+    static bool PointerOverUI()
+    {
+        return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
     }
 
     public void AddBonus(int amount)
@@ -118,6 +127,8 @@ public class GameManager : MonoBehaviour
     {
         if (!IsPlaying) return;
         IsPlaying = false;
+        SoundManager.StopBgm();
+        SoundManager.Play(SoundManager.Instance?.deathSfx);
 
         int finalScore = GetCurrentRunScore();
         if (ScoreSystem.Instance != null)
