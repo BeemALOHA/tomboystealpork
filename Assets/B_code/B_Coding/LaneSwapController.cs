@@ -34,6 +34,7 @@ public class LaneSwapController : MonoBehaviour
     private void Update()
     {
         if (GameManager.Instance != null && !GameManager.Instance.IsPlaying) return;
+        if (PauseMenu.IsPaused) return;   // หยุดเกมอยู่ ห้ามสลับตัว
 
         if (cooldownTimer > 0f)
             cooldownTimer -= Time.deltaTime;
@@ -78,6 +79,9 @@ public class LaneSwapController : MonoBehaviour
 
         aAtPoint1 = !aAtPoint1;
         cooldownTimer = swapCooldown;
+
+        // เสียงสลับตัว
+        SoundManager.Play(SoundManager.Instance?.swapSfx);
     }
 
     private float GetCurrentY(RunnerController runner)

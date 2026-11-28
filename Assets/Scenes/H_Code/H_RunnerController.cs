@@ -113,6 +113,7 @@ public class RunnerController : MonoBehaviour
         SetVelY(gravityDir * flipKick);
         IsGrounded = false;
         SetTrigger("Flip");
+        SoundManager.Play(SoundManager.Instance?.flipSfx);
     }
 
     bool CheckGround()
@@ -137,6 +138,7 @@ public class RunnerController : MonoBehaviour
             if (canStompGhosts && IsStomping(other))
             {
                 ghost.Stomp();
+                SoundManager.Play(SoundManager.Instance?.stompSfx);
                 SetVelY(-gravityDir * stompBounce);
                 GameManager.Instance?.AddBonus(ghost.scoreValue);
                 return;
@@ -161,6 +163,7 @@ public class RunnerController : MonoBehaviour
     {
         if (IsDead) return;
         IsDead = true;
+        
         SetTrigger("Dead");
         if (deathEffect != null) Instantiate(deathEffect, transform.position, Quaternion.identity);
         GameManager.Instance?.GameOver();

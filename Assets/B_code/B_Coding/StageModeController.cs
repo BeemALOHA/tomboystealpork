@@ -130,6 +130,10 @@ public class StageModeController : MonoBehaviour
 
         Time.timeScale = 0f;
 
+        // เสียงชนะ (เล่นได้แม้ timeScale = 0)
+        SoundManager.StopBgm();
+        SoundManager.Play(SoundManager.Instance?.winSfx);
+
         if (winPanel != null)
             winPanel.SetActive(true);
 
