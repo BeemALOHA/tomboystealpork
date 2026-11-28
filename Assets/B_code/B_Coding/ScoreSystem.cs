@@ -29,7 +29,8 @@ public class ScoreSystem : MonoBehaviour
     private int lastShownScore = -1;
 
     public int TotalScore => Mathf.FloorToInt(survivalTimer * pointsPerSecond) + bonusScore;
-    public bool IsPlaying => GameManager.Instance == null || GameManager.Instance.IsPlaying;
+    public bool IsScoring { get; set; } = true;
+    public bool IsPlaying => IsScoring && (GameManager.Instance == null || GameManager.Instance.IsPlaying);
 
     public event Action<int> OnScoreChanged;
     public event Action<int> OnBonusAdded;
@@ -72,6 +73,7 @@ public class ScoreSystem : MonoBehaviour
         survivalTimer = 0f;
         bonusScore = 0;
         lastShownScore = -1;
+        IsScoring = true;
         RefreshScoreUI(force: true);
     }
 

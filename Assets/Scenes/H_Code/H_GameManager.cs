@@ -25,7 +25,7 @@ public class GameManager : MonoBehaviour
     public float startDelay = 1f;
     float startTimer;
 
-    [Header("UI คะแนน")]
+    [Header("UI คะแนนระหว่างเล่น")]
     [Tooltip("ข้อความแสดงคะแนนแบบ TextMeshPro (ไม่บังคับ)")]
     public TMP_Text scoreTextTMP;
     [Tooltip("ข้อความแสดงคะแนนแบบ Legacy UI Text (ไม่บังคับ)")]
@@ -35,6 +35,11 @@ public class GameManager : MonoBehaviour
     [Header("UI Game Over")]
     [Tooltip("Panel หน้าจอ Game Over ที่ซ่อนไว้ตอนเริ่มเกม")]
     public GameObject gameOverPanel;
+    [Tooltip("ข้อความแสดงคะแนนรอบนี้บนหน้า Game Over (TextMeshPro)")]
+    public TMP_Text loseScoreTextTMP;
+    [Tooltip("ข้อความแสดงคะแนนรอบนี้บนหน้า Game Over (Legacy UI Text)")]
+    public Text loseScoreTextLegacy;
+    public string loseScoreFormat = "คะแนนรอบนี้: {0}";
 
     public float Speed { get; private set; }
     public float Distance { get; private set; }
@@ -102,6 +107,7 @@ public class GameManager : MonoBehaviour
     public void AddBonus(int amount)
     {
         BonusScore += amount;
+        ScoreSystem.Instance?.AddStompBonus(amount);
         UpdateScoreUI(force: true);
     }
 
@@ -112,7 +118,14 @@ public class GameManager : MonoBehaviour
     {
         if (!IsPlaying) return;
         IsPlaying = false;
+
+        int finalScore = GetCurrentRunScore();
+        if (ScoreSystem.Instance != null)
+            ScoreSystem.Instance.IsScoring = false;
+
         UpdateScoreUI(force: true);
+        UpdateLoseScoreUI(finalScore);
+
         Time.timeScale = 0f;
 
         if (gameOverPanel != null)
@@ -127,14 +140,29 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
+    int GetCurrentRunScore()
+    {
+        if (ScoreSystem.Instance != null)
+            return ScoreSystem.Instance.TotalScore;
+
+        return Score;
+    }
+
     void UpdateScoreUI(bool force = false)
     {
-        int current = Score;
+        int current = ScoreSystem.Instance != null ? ScoreSystem.Instance.TotalScore : Score;
         if (!force && current == lastShownScore) return;
         lastShownScore = current;
 
         string text = string.Format(scoreFormat, current);
         if (scoreTextTMP != null) scoreTextTMP.text = text;
         if (scoreTextLegacy != null) scoreTextLegacy.text = text;
+    }
+
+    void UpdateLoseScoreUI(int finalScore)
+    {
+        string text = string.Format(loseScoreFormat, finalScore);
+        if (loseScoreTextTMP != null) loseScoreTextTMP.text = text;
+        if (loseScoreTextLegacy != null) loseScoreTextLegacy.text = text;
     }
 }
