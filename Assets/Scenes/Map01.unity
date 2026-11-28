@@ -1537,6 +1537,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: PlayButton
       objectReference: {fileID: 0}
+    - target: {fileID: 2085711569223105142, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_fontSize
+      value: 48
+      objectReference: {fileID: 0}
+    - target: {fileID: 2085711569223105142, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 48
+      objectReference: {fileID: 0}
     - target: {fileID: 2364062037806531591, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
