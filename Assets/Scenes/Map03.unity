@@ -181,12 +181,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StandaloneObstacleSpawner
   obstaclePrefabs:
   - {fileID: 5367747264325890345, guid: 3f939f69650608d4f844b7d64f81bc65, type: 3}
-  - {fileID: 6489413536844991626, guid: f583b232b4604f34d94be674b75f564d, type: 3}
-  - {fileID: 3952664180237286281, guid: e3e0061e8aa28d647b6134a37189533d, type: 3}
   - {fileID: 5367747264325890345, guid: 8520019290871ac41ac779d876a4b148, type: 3}
   - {fileID: 1278306404}
+  - {fileID: 1115270636}
+  - {fileID: 5367747264325890345, guid: f8e1fe91e42d2e543b52350134270a75, type: 3}
   scrollSpeed: 8
-  spawnInterval: 5
+  spawnInterval: 6
   destroyX: -35
   preventImmediateRepeat: 1
 --- !u!4 &4388536
@@ -198,7 +198,7 @@ Transform:
   m_GameObject: {fileID: 4388534}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.8, y: -49.23, z: 0}
+  m_LocalPosition: {x: 20.24, y: -49.23, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1574,7 +1574,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f54859fb6a42a9144999c49488a09d25, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageModeController
-  stageDuration: 70
+  stageDuration: 100
   metersPerSecondDisplay: 10
   distanceFormat: Goal in {0} m
   remainingDistanceTMP: {fileID: 0}
@@ -2317,12 +2317,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StandaloneObstacleSpawner
   obstaclePrefabs:
+  - {fileID: 5367747264325890345, guid: f8e1fe91e42d2e543b52350134270a75, type: 3}
   - {fileID: 9114759466430982743, guid: e3c8fce855b9fe64796d32a95cf3abe7, type: 3}
   - {fileID: 4187611182243078262, guid: 41e7bbd2d58e1914a83280a6baf5beba, type: 3}
   - {fileID: 5367747264325890345, guid: 8520019290871ac41ac779d876a4b148, type: 3}
   - {fileID: 1115270636}
+  - {fileID: 1278306404}
   scrollSpeed: 8
-  spawnInterval: 5
+  spawnInterval: 6
   destroyX: -35
   preventImmediateRepeat: 1
 --- !u!4 &1067899659
