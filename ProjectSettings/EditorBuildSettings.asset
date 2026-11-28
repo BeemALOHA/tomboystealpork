@@ -17,6 +17,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Testmap.unity
     guid: d796843f4440d8b4e8a32685383897ab
+  - enabled: 1
+    path: Assets/Scenes/Map01.unity
+    guid: 319dee462ea5c134d91602fe0cb2d56d
+  - enabled: 1
+    path: Assets/Scenes/Map02.unity
+    guid: afcd40f1e9ae2d74da1fa86ce494c73d
+  - enabled: 1
+    path: Assets/Scenes/Map03.unity
+    guid: 2033cfe5b9b79134db1f616e678bf5f1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
