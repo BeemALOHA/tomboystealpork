@@ -1946,6 +1946,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5256366703607243229, guid: 6aa8791bb5e57144ba5000c4876a7388, type: 3}
+      propertyPath: 'allowedPlayers.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2104403027}
     - target: {fileID: 8087305206044664608, guid: 6aa8791bb5e57144ba5000c4876a7388, type: 3}
       propertyPath: m_Name
       value: Boy_Wall_Pattern 2
