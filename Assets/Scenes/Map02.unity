@@ -1795,7 +1795,31 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 724864975}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1372310455}
+        m_TargetAssemblyTypeName: PauseMenu, Assembly-CSharp
+        m_MethodName: BackToMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 2104823847}
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
+        m_MethodName: PlayButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &724864975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2732,6 +2756,38 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: PlayButton
       objectReference: {fileID: 0}
+    - target: {fileID: 2364062037806531591, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2364062037806531591, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2364062037806531591, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2364062037806531591, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2507462265964377059, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2507462265964377059, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2507462265964377059, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2507462265964377059, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3510990953948878171, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -2740,6 +2796,22 @@ PrefabInstance:
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: PlayButton
       objectReference: {fileID: 0}
+    - target: {fileID: 3991503657729001306, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3991503657729001306, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3991503657729001306, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3991503657729001306, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4064840433122099361, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -2748,13 +2820,49 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: PlayButton
       objectReference: {fileID: 0}
+    - target: {fileID: 4513956093211626822, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4513956093211626822, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4513956093211626822, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4513956093211626822, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4727720334681130032, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2104823847}
     - target: {fileID: 4727720334681130032, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Resume
+      objectReference: {fileID: 0}
+    - target: {fileID: 4727720334681130032, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: PlayButton
+      objectReference: {fileID: 0}
+    - target: {fileID: 4882588588512530064, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4882588588512530064, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4882588588512530064, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4882588588512530064, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6274662565674513805, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: onValueChanged.m_PersistentCalls.m_Calls.Array.size
@@ -2780,6 +2888,22 @@ PrefabInstance:
       propertyPath: onValueChanged.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: SoundManager, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 6336773038286374673, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6336773038286374673, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6336773038286374673, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6336773038286374673, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7118448393329914832, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -2802,6 +2926,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7985589193444944840, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8560033068691126841, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8560033068691126841, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8560033068691126841, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8560033068691126841, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+      propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8951202099446566358, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
@@ -2889,6 +3029,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+--- !u!114 &1372310455 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8932473029512194663, guid: 1282e2b2f67c05544a8c1592a5ce0d6d, type: 3}
+  m_PrefabInstance: {fileID: 1372310454}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8cf127fd89b50c45b4510dee477d0e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
 --- !u!1 &1385390843
 GameObject:
   m_ObjectHideFlags: 0
@@ -4280,7 +4431,31 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2129722776}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2104823847}
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
+        m_MethodName: PlayButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1372310455}
+        m_TargetAssemblyTypeName: PauseMenu, Assembly-CSharp
+        m_MethodName: Restart
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2129722776
 MonoBehaviour:
   m_ObjectHideFlags: 0
